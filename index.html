@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farzan Khan — Designer & Developer</title>
+  <meta name="description"
+    content="Farzan Khan — designer and developer building websites and digital products for small businesses and startups." />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e0e0c'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23d9c084' stroke-width='1.5'/%3E%3Ctext x='32' y='40' font-family='Fraunces, Georgia, serif' font-size='18' font-style='italic' font-weight='400' fill='%23ece6d8' text-anchor='middle'%3Efk.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Fraunces (serif display) + Inter Tight (body) — both Google Fonts, free -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter+Tight:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#" class="nav__logo">
+      <span class="logo-dot"></span>
+      <span class="logo-text">fk.</span>
+    </a>
+
+    <nav class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" aria-label="Toggle theme">☽</button>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__tag">
+      <span class="tag-dot"></span>
+      Available for new projects · 2026
+    </div>
+
+    <h1 class="hero__title">
+      Designing & building <em>thoughtful</em><br />
+      websites and digital <em>products</em>
+    </h1>
+
+    <p class="hero__sub">
+      I'm Farzan — a designer and developer working with small businesses and
+      startups to turn rough ideas into refined experiences that ship.
+    </p>
+
+    <div class="hero__cta">
+      <!-- <a href="#work" class="btn btn--primary">See selected work</a> -->
+      <a href="#contact" class="btn btn--ghost">Start a project →</a>
+    </div>
+
+    <div class="hero__meta">
+      <div><span>Based in</span> India</div>
+      <div><span>Currently</span> Final-year CS · VIT Bhopal</div>
+      <div><span>Stack</span> Figma · Next.js · Tailwind</div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE / SERVICES STRIP ===== -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Web Design</span><span>·</span>
+      <span>Product Design</span><span>·</span>
+      <span>Landing Pages</span><span>·</span>
+      <span>Brand Identity</span><span>·</span>
+      <span>Webflow & Next.js</span><span>·</span>
+      <span>SaaS UI</span><span>·</span>
+      <span>Web Design</span><span>·</span>
+      <span>Product Design</span><span>·</span>
+      <span>Landing Pages</span><span>·</span>
+      <span>Brand Identity</span><span>·</span>
+      <span>Webflow & Next.js</span><span>·</span>
+      <span>SaaS UI</span><span>·</span>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section id="work" class="work">
+    <div class="section-head">
+      <span class="section-head__label">— 01 / My Work</span>
+      <h2 class="section-head__title">
+        A few <em>pieces</em> to display
+      </h2>
+    </div>
+
+    <div class="projects">
+
+      <!-- Project 1: Café Mitti -->
+      <article class="project">
+        <div class="project__num">01</div>
+        <div class="project__visual">
+          <div class="project__visual-inner">
+            <img src="Cafe Mitti.png" alt="Café Mitti website screenshot" class="project__img" />
+          </div>
+        </div>
+        <div class="project__info">
+          <div class="project__tags">
+            <span>Web Design</span>
+            <span>Café</span>
+            <span>Development</span>
+          </div>
+          <h3 class="project__title">Café Mitti</h3>
+          <p class="project__desc">
+            A warm, earth-toned site for an imagined specialty coffee café in Agra.
+            Terracotta palette, slow scroll, and a menu that breathes — built to
+            feel like the room it describes.
+          </p>
+          <a href="https://cafe-mitti.vercel.app/" target="_blank" rel="noopener" class="project__link"
+            data-hover="Visit site">
+            <span>Read the room </span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 2: Café Interlude -->
+      <article class="project">
+        <div class="project__num">02</div>
+        <div class="project__visual">
+          <div class="project__visual-inner">
+            <img src="Cafe Interlude.png" alt="Café Interlude website screenshot" class="project__img" />
+          </div>
+        </div>
+        <div class="project__info">
+          <div class="project__tags">
+            <span>Web Design</span>
+            <span>Jazz Lounge</span>
+            <span>Editorial</span>
+          </div>
+          <h3 class="project__title">Café Interlude</h3>
+          <p class="project__desc">
+            A late-night jazz lounge and specialty coffee bar — midnight navy,
+            aged brass, vinyl-only. An editorial-style site that treats the
+            menu, the music, and the space as one continuous mood.
+          </p>
+          <a href="https://cafe-interlude.vercel.app/" target="_blank" rel="noopener" class="project__link"
+            data-hover="Visit site">
+            <span>Read the room </span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 3: Pulp. -->
+      <article class="project">
+        <div class="project__num">03</div>
+        <div class="project__visual">
+          <div class="project__visual-inner">
+            <img src="Pulp.png" alt="Pulp. website screenshot" class="project__img" />
+          </div>
+        </div>
+        <div class="project__info">
+          <div class="project__tags">
+            <span>Brand & Web</span>
+            <span>D2C Beverage</span>
+            <span>Landing Page</span>
+          </div>
+          <h3 class="project__title">Pulp.</h3>
+          <p class="project__desc">
+            A loud, mood-first functional drinks brand — four cans, four moods,
+            zero beige. Bold type, pop colors, and an irreverent voice built for
+            a generation tired of wellness lectures.
+          </p>
+          <a href="https://pulp-five.vercel.app/" target="_blank" rel="noopener" class="project__link"
+            data-hover="Visit site">
+            <span>Read the room </span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="section-head">
+      <span class="section-head__label">— 02 / About</span>
+      <h2 class="section-head__title">
+        Quietly obsessed with the <em>craft</em> of shipping good work.
+      </h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__bio">
+        <p>
+          I'm a final-year Computer Science student, working
+          independently with small businesses and early-stage startups to
+          design and build their web presence.
+        </p>
+        <p>
+          My background sits at the intersection of <em>engineering</em> and
+          <em>design</em> — I write the code, draw the screens, and care
+          equally about both. I work fast, communicate clearly, and ship things
+          that don't fall apart.
+        </p>
+        <p>
+          When I'm not building, I'm reading about systems, sketching ideas
+          with friends, or running small side projects on Gumroad.
+        </p>
+      </div>
+
+      <div class="about__details">
+        <div class="detail">
+          <span class="detail__label">Currently</span>
+          <span class="detail__value">Open to freelance & contract work</span>
+        </div>
+        <div class="detail">
+          <span class="detail__label">Toolkit</span>
+          <span class="detail__value">Figma, Next.js, Tailwind, Framer Motion, Vercel</span>
+        </div>
+        <div class="detail">
+          <span class="detail__label">Working with</span>
+          <span class="detail__value">Cafes, small businesses, early-stage startups</span>
+        </div>
+        <div class="detail">
+          <span class="detail__label">Based in</span>
+          <span class="detail__value">India · Working remote, worldwide</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section id="process" class="process">
+    <div class="section-head">
+      <span class="section-head__label">— 03 / Process</span>
+      <h2 class="section-head__title">
+        How a project actually <em>moves</em>
+      </h2>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__ghost step__ghost--left" aria-hidden="true">
+          <span class="step__ghost-num">01</span>
+          <span class="step__ghost-tag">Listen</span>
+        </div>
+        <div class="step__ghost step__ghost--right" aria-hidden="true">
+          <span class="step__ghost-num">01</span>
+          <span class="step__ghost-tag">Understand</span>
+        </div>
+        <span class="step__num">01</span>
+        <h3>Discovery</h3>
+        <p>A 15-minute call to understand the goal, audience, and what would actually move the needle for your business.
+        </p>
+      </li>
+      <li class="step">
+        <div class="step__ghost step__ghost--left" aria-hidden="true">
+          <span class="step__ghost-num">02</span>
+          <span class="step__ghost-tag">Scope</span>
+        </div>
+        <div class="step__ghost step__ghost--right" aria-hidden="true">
+          <span class="step__ghost-num">02</span>
+          <span class="step__ghost-tag">Price</span>
+        </div>
+        <span class="step__num">02</span>
+        <h3>Proposal</h3>
+        <p>A clear scope, timeline, and price within 48 hours. No agency fluff — what's included, what's not, what it
+          costs.</p>
+      </li>
+      <li class="step">
+        <div class="step__ghost step__ghost--left" aria-hidden="true">
+          <span class="step__ghost-num">03</span>
+          <span class="step__ghost-tag">Wireframe</span>
+        </div>
+        <div class="step__ghost step__ghost--right" aria-hidden="true">
+          <span class="step__ghost-num">03</span>
+          <span class="step__ghost-tag">Refine</span>
+        </div>
+        <span class="step__num">03</span>
+        <h3>Design</h3>
+        <p>Wireframes first, then high-fidelity screens. Two rounds of feedback baked in. You see it on a staging URL as
+          it comes together.</p>
+      </li>
+      <li class="step">
+        <div class="step__ghost step__ghost--left" aria-hidden="true">
+          <span class="step__ghost-num">04</span>
+          <span class="step__ghost-tag">Build</span>
+        </div>
+        <div class="step__ghost step__ghost--right" aria-hidden="true">
+          <span class="step__ghost-num">04</span>
+          <span class="step__ghost-tag">Ship</span>
+        </div>
+        <span class="step__num">04</span>
+        <h3>Build & Launch</h3>
+        <p>Fast, accessible, SEO-ready. Domain setup, hosting, handover doc — all yours. Thirty days of post-launch
+          support included.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===== CONTACT / CTA ===== -->
+  <section id="contact" class="contact">
+    <div class="contact__inner">
+      <span class="section-head__label">— 04 / Let's talk</span>
+      <h2 class="contact__title">
+        Have something <em>worth building</em>?
+      </h2>
+      <p class="contact__sub">
+        Whether it's a new site, a redesign, or a product idea you can't stop
+        thinking about — I'd love to hear about it.
+      </p>
+
+      <a href="mailto:farzankhan1800@gmail.com" class="contact__email">
+        farzankhan1800@gmail.com
+        <span class="arrow">↗</span>
+      </a>
+
+      <div class="contact__socials">
+        <a href="# https://www.linkedin.com/in/farzan-k-06a108313/">LinkedIn ↗</a>
+
+
+        <a href="#">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__left">
+      <span class="footer__name">Farzan Khan</span>
+      <span class="footer__year">© 2026 — All rights reserved</span>
+    </div>
+    <div class="footer__right">
+      <span>Designed & built from scratch · v1.0</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
